@@ -1,0 +1,10 @@
+*.iso
+*.bin
+*.xdelta
+*.ps2
+*.p2s
+*.pnach
+*.7z
+*.zip
+Thumbs.db
+desktop.ini

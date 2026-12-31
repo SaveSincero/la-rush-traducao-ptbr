@@ -1,0 +1,62 @@
+name: Algo não funciona
+description: Erro ao aplicar o patch, legendas que não aparecem ou travamento.
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Quanto mais completo, mais rápido dá para achar a causa.
+  - type: dropdown
+    id: plataforma
+    attributes:
+      label: Onde você joga?
+      options:
+        - PCSX2 (emulador)
+        - PlayStation 2
+    validations:
+      required: true
+  - type: dropdown
+    id: patch
+    attributes:
+      label: Qual patch você usou?
+      options:
+        - Completo
+        - RetroAchievements
+    validations:
+      required: true
+  - type: input
+    id: versao-programa
+    attributes:
+      label: Qual a versão do PCSX2?
+      description: No PlayStation 2, escreva "PS2".
+      placeholder: v2.8.2
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que acontece?
+      description: Diga também o que você esperava e em que cena, prova ou menu acontece.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez até o problema aparecer?
+      placeholder: |
+        1. Apliquei o patch com o Delta Patcher...
+        2. Abri o jogo e...
+    validations:
+      required: true
+  - type: input
+    id: md5
+    attributes:
+      label: MD5 da ISO original
+      description: O README mostra como conferir, na seção "Qual ISO usar".
+      placeholder: fbf0c90134fa846f2a04616e2f02848d
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Fotos da tela ou mensagem de erro
+      description: Arraste as imagens para cá ou cole o texto do erro. Não envie a ISO nem arquivos do jogo.
