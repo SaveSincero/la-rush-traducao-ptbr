@@ -13,7 +13,7 @@
 
 Tradução do canal **[Save Sincero](https://www.youtube.com/@SaveSincero)**.
 
-[Baixar](#-baixar) · [Qual ISO usar](#-qual-iso-usar) · [Como aplicar](#%EF%B8%8F-como-aplicar) · [Como jogar](#%EF%B8%8F-como-jogar) · [Limitações](#%EF%B8%8F-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes) · [Relatar problema](#-encontrou-um-problema)
+[Mídia](#-mídia) · [Baixar](#-baixar) · [Qual ISO usar](#-qual-iso-usar) · [Como aplicar](#%EF%B8%8F-como-aplicar) · [Como jogar](#%EF%B8%8F-como-jogar) · [Limitações](#%EF%B8%8F-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes) · [Relatar problema](#-encontrou-um-problema)
 
 </div>
 
@@ -28,7 +28,17 @@ Tradução do canal **[Save Sincero](https://www.youtube.com/@SaveSincero)**.
 - **Acentos funcionando** em todos os textos.
 - **As vozes continuam em inglês.** Só os textos mudam.
 
-## 📸 Fotos
+## 🎬 Mídia
+
+<div align="center">
+
+<a href="docs/video/la-rush-ptbr.mp4"><img src="docs/video/la-rush-ptbr.webp" alt="Vídeo do L.A. Rush em português: corrida, menus, cenas legendadas, ligações e provas" width="720"></a>
+
+*Clique para abrir o vídeo em alta qualidade (39 segundos, sem som).*
+
+</div>
+
+### Fotos
 
 | | |
 |:---:|:---:|
