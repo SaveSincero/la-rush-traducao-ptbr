@@ -52,7 +52,7 @@ Na página de **[versões (Releases)](https://github.com/SaveSincero/la-rush-tra
 
 | | Completo | RetroAchievements |
 |---|:---:|:---:|
-| **Arquivo** | `LA.Rush.USA.PT-BR.v1.0.Completo.xdelta` | `LA.Rush.USA.PT-BR.v1.0.RetroAchievements.xdelta` |
+| **Arquivo** | `LA.Rush.USA.PT-BR.v1.0.1.Completo.xdelta` | `LA.Rush.USA.PT-BR.v1.0.1.RetroAchievements.xdelta` |
 | Legendas, menus, fotos e celular | ✅ | ✅ |
 | Avisos da tela (*Volta*, *Vel. Mínima*, *Polegadas*...) | ✅ | ❌ em inglês |
 | Conquistas do RetroAchievements | ❌ | ✅ |
@@ -98,7 +98,7 @@ Versão europeia (PAL) ou ISO modificada não servem.
 ### Pela linha de comando (xdelta3)
 
 ```
-xdelta3 -d -s "L.A. Rush (USA).iso" "LA.Rush.USA.PT-BR.v1.0.Completo.xdelta" "L.A. Rush (USA) PT-BR.iso"
+xdelta3 -d -s "L.A. Rush (USA).iso" "LA.Rush.USA.PT-BR.v1.0.1.Completo.xdelta" "L.A. Rush (USA) PT-BR.iso"
 ```
 
 A ISO traduzida tem o mesmo tamanho da original. Para conferir se deu certo:
